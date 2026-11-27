@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "use_hyperion": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:netherite_sword"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{HYPERION:1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "cmd:rightclick/use"
+  }
+}

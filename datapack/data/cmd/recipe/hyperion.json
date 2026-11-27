@@ -1,0 +1,229 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "N",
+    "N",
+    "S"
+  ],
+  "key": {
+    "N": "minecraft:nether_star",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": "{HYPERION:1b}",
+      "minecraft:custom_name": {
+        "text": "",
+        "extra": [
+          {
+            "text": "Heroic Hyperion ",
+            "italic": false,
+            "color": "light_purple"
+          },
+          {
+            "text": "✪✪✪✪✪",
+            "italic": false,
+            "color": "gold"
+          }
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "text": "",
+          "extra": [
+            {
+              "text": "Item Ability: Wither Impact ",
+              "italic": false,
+              "color": "gold"
+            },
+            {
+              "text": "RIGHT CLICK",
+              "italic": false,
+              "color": "yellow",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "text": "",
+          "extra": [
+            {
+              "text": "Teleport ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "10 blocks ",
+              "italic": false,
+              "color": "green"
+            },
+            {
+              "text": "ahead of you, then implode.",
+              "italic": false,
+              "color": "gray"
+            }
+          ]
+        },
+        {
+          "text": "",
+          "extra": [
+            {
+              "text": "Deals ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "96 damage ",
+              "italic": false,
+              "color": "red"
+            },
+            {
+              "text": "within ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "10 blocks ",
+              "italic": false,
+              "color": "green"
+            },
+            {
+              "text": "(",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "64 damage ",
+              "italic": false,
+              "color": "red"
+            },
+            {
+              "text": "to undead mobs).",
+              "italic": false,
+              "color": "gray"
+            }
+          ]
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "",
+          "extra": [
+            {
+              "text": "Supports: ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "Sharpness, Smite, Bane of Arthropods, Fire Aspect, Looting, Telekinesis I",
+              "italic": false,
+              "color": "blue"
+            },
+            {
+              "text": ".",
+              "italic": false,
+              "color": "gray"
+            }
+          ]
+        },
+        {
+          "text": "",
+          "extra": [
+            {
+              "text": "Heals ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "8 HP",
+              "italic": false,
+              "color": "green"
+            },
+            {
+              "text": ", granting ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "Absorption III ",
+              "italic": false,
+              "color": "yellow"
+            },
+            {
+              "text": "and ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "Resistance III ",
+              "italic": false,
+              "color": "aqua"
+            },
+            {
+              "text": "for ",
+              "italic": false,
+              "color": "gray"
+            },
+            {
+              "text": "5 seconds",
+              "italic": false,
+              "color": "yellow"
+            },
+            {
+              "text": ".",
+              "italic": false,
+              "color": "gray"
+            }
+          ]
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "",
+          "extra": [
+            {
+              "text": "e",
+              "italic": false,
+              "color": "light_purple",
+              "bold": true,
+              "obfuscated": true
+            },
+            {
+              "text": " MYTHIC DUNGEON SWORD ",
+              "italic": false,
+              "color": "light_purple",
+              "bold": true,
+              "obfuscated": false
+            },
+            {
+              "text": "e",
+              "italic": false,
+              "color": "light_purple",
+              "bold": true,
+              "obfuscated": true
+            }
+          ]
+        }
+      ],
+      "minecraft:blocks_attacks": {
+        "block_delay_seconds": 0.0,
+        "damage_reductions": [
+          {
+            "base": 0.0,
+            "factor": 0.5
+          }
+        ]
+      },
+      "minecraft:custom_model_data": {
+        "strings": [
+          "hyperion"
+        ]
+      }
+    }
+  }
+}

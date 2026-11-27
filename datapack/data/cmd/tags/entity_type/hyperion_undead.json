@@ -1,0 +1,20 @@
+{
+  "values": [
+    "minecraft:bogged",
+    "minecraft:drowned",
+    "minecraft:husk",
+    {
+      "id": "minecraft:parched",
+      "required": false
+    },
+    "minecraft:phantom",
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:wither",
+    "minecraft:wither_skeleton",
+    "minecraft:zoglin",
+    "minecraft:zombie",
+    "minecraft:zombie_villager",
+    "minecraft:zombified_piglin"
+  ]
+}
