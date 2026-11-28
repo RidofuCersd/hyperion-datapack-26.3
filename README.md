@@ -14,6 +14,7 @@ A custom Minecraft Java Edition (**26.3**) datapack adding the **Hyperion** Neth
   - **Wither Shield:** Restores 8 HP and grants Absorption III + Resistance III for 5 seconds (silent explosion/teleport SFX).
   - **Crafting Recipe:** Craft an unenchanted Hyperion by placing 2 Nether Stars vertically above 1 Stick in any column of a Crafting Table.
 - `resourcepack/` — Source files for the **optional** 19-frame animated resource pack (`16x304`, `frametime: 2`) mapped via `custom_model_data: "hyperion"` so renaming on an Anvil preserves the custom texture.
+- `releases/Hyperion_Datapack_26.3.zip` — Ready-to-use zipped datapack you can drop directly into `.minecraft/saves/<your_world>/datapacks/`.
 - `releases/Hyperion_ResourcePack_26.3.zip` — Ready-to-use zipped resource pack you can drop directly into `.minecraft/resourcepacks/`.
 - `src/` — Development history from the initial 26.3 `carrot_on_a_stick` prototype (`v1_carrot_on_a_stick`) to the 47-mob `netherite_sword` iteration (`v2_netherite_47_mobs`).
 
@@ -22,8 +23,8 @@ A custom Minecraft Java Edition (**26.3**) datapack adding the **Hyperion** Neth
 ## Installation
 
 ### 1. Datapack (Required)
-1. Download the datapack from **Modrinth** / **CurseForge** (or zip the contents of `datapack/`).
-2. Place the `.zip` file into `.minecraft/saves/<your_world>/datapacks/`.
+1. Download `releases/Hyperion_Datapack_26.3.zip` (or from **Modrinth** / **CurseForge**, or zip the contents of `datapack/`).
+2. Place `Hyperion_Datapack_26.3.zip` into `.minecraft/saves/<your_world>/datapacks/`.
 3. Run `/reload` in-game.
 
 ### 2. Animated Resource Pack (Optional)
@@ -36,8 +37,14 @@ A custom Minecraft Java Edition (**26.3**) datapack adding the **Hyperion** Neth
 ## Commands
 
 - Give enchanted Hyperion: `/function cmd:give`
-- Initialize scoreboards & player immunity: `/function cmd:rightclick/hypesetup`
+- Initialize scoreboards & player immunity *(optional)*: `/function cmd:rightclick/hypesetup` — Scoreboards already auto-initialize on load via `minecraft:load`, and Wither Impact only damages the 50 mobs listed in `#cmd:hyperion_all`.
 - Apply Telekinesis I to held sword: `/enchant @s cmd:telekinesis`
+
+---
+
+## License
+
+See [LICENSE](LICENSE) for full license terms.
 
 ---
 

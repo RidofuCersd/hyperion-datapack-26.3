@@ -1,2 +1,2 @@
-tag @p add immune
+tag @s add immune
 function cmd:load
